@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f7f9fa;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+  color: #5624d0;
+  margin-right: 20px;
+}
+
+.header input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+}
+
+.header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  gap: 18px;
+  padding: 15px 25px;
+  background: white;
+  overflow-x: auto;
+}
+
+.categories span {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Banner */
+.banner {
+  background: linear-gradient(to right, #5624d0, #8b5cf6);
+  color: white;
+  padding: 50px;
+  text-align: center;
+}
+
+/* Sections */
+.section {
+  padding: 30px;
+}
+
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Course Card */
+.course-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.course-card h3 {
+  font-size: 16px;
+  margin: 12px;
+}
+
+.course-card p {
+  margin: 6px 12px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+  color: #5624d0;
+}
+
+.price span {
+  text-decoration: line-through;
+  color: gray;
+  font-size: 14px;
+}
+
+/* Topics */
+.topics {
+  padding: 30px;
+}
+
+.topic-list span {
+  display: inline-block;
+  background: #e9e7ff;
+  color: #5624d0;
+  padding: 10px 18px;
+  border-radius: 25px;
+  margin: 6px;
+  font-weight: 500;
+}
+
+/* Footer */
+.footer {
+  background: #1c1d1f;
+  color: white;
+  padding: 35px;
+  text-align: center;
+}
